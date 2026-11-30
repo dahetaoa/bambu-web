@@ -1,0 +1,3101 @@
+{
+  "machine": "Bambu Lab P1S 0.4 nozzle",
+  "machines": [
+    {
+      "name": "Bambu Lab P1S 0.4 nozzle",
+      "model": "Bambu Lab P1S",
+      "nozzle": "0.4",
+      "bedSize": {
+        "x": 256,
+        "y": 256,
+        "z": 250
+      },
+      "defaultProcess": "0.20mm Standard @BBL X1C",
+      "defaultFilaments": [
+        "Bambu PLA Basic @BBL P1S 0.4 nozzle"
+      ]
+    }
+  ],
+  "filaments": [
+    {
+      "name": "Bambu ABS @BBL P1S 0.4 nozzle",
+      "id": "GFB00",
+      "type": "ABS",
+      "vendor": "Bambu Lab",
+      "label": "Bambu ABS",
+      "nozzleTemp": 270,
+      "nozzleTempInitial": 260,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 90,
+        "hot": 90,
+        "textured": 90
+      },
+      "nozzleTempRange": [
+        240,
+        280
+      ],
+      "fanMax": 60,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 16,
+      "flowRatio": 0.95,
+      "density": 1.04,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu ABS-GF @BBL X1C",
+      "id": "GFB50",
+      "type": "ABS-GF",
+      "vendor": "Bambu Lab",
+      "label": "Bambu ABS-GF",
+      "nozzleTemp": 270,
+      "nozzleTempInitial": 260,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 90,
+        "hot": 90,
+        "textured": 90
+      },
+      "nozzleTempRange": [
+        240,
+        280
+      ],
+      "fanMax": 30,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 0.95,
+      "density": 1.08,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu ASA @BBL X1C 0.4 nozzle",
+      "id": "GFB01",
+      "type": "ASA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu ASA",
+      "nozzleTemp": 270,
+      "nozzleTempInitial": 270,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        240,
+        280
+      ],
+      "fanMax": 35,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 18,
+      "flowRatio": 0.95,
+      "density": 1.05,
+      "chamberTemp": 60,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab P1P 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1P 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu ASA-Aero @BBL X1C",
+      "id": "GFB02",
+      "type": "ASA-AERO",
+      "vendor": "Bambu Lab",
+      "label": "Bambu ASA-Aero",
+      "nozzleTemp": 270,
+      "nozzleTempInitial": 270,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 90,
+        "hot": 90,
+        "textured": 90
+      },
+      "nozzleTempRange": [
+        240,
+        280
+      ],
+      "fanMax": 50,
+      "fanMin": 30,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 0.52,
+      "density": 0.99,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu ASA-CF @BBL X1C",
+      "id": "GFB51",
+      "type": "ASA-CF",
+      "vendor": "Bambu Lab",
+      "label": "Bambu ASA-CF",
+      "nozzleTemp": 275,
+      "nozzleTempInitial": 275,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        250,
+        280
+      ],
+      "fanMax": 25,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 18,
+      "flowRatio": 0.89,
+      "density": 1.02,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PA-CF @BBL X1C",
+      "id": "GFN03",
+      "type": "PA-CF",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PA-CF",
+      "nozzleTemp": 290,
+      "nozzleTempInitial": 290,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        260,
+        300
+      ],
+      "fanMax": 30,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 8,
+      "flowRatio": 0.96,
+      "density": 1.09,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PA6-CF @BBL X1C",
+      "id": "GFN05",
+      "type": "PA6-CF",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PA6-CF",
+      "nozzleTemp": 275,
+      "nozzleTempInitial": 275,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        260,
+        300
+      ],
+      "fanMax": 30,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 8,
+      "flowRatio": 0.96,
+      "density": 1.1,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PA6-GF @BBL X1C",
+      "id": "GFN08",
+      "type": "PA-GF",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PA6-GF",
+      "nozzleTemp": 265,
+      "nozzleTempInitial": 265,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        260,
+        300
+      ],
+      "fanMax": 30,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 10.5,
+      "flowRatio": 0.96,
+      "density": 1.14,
+      "chamberTemp": 60,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PAHT-CF @BBL X1C",
+      "id": "GFN04",
+      "type": "PA-CF",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PAHT-CF",
+      "nozzleTemp": 290,
+      "nozzleTempInitial": 290,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        260,
+        300
+      ],
+      "fanMax": 30,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 8,
+      "flowRatio": 0.96,
+      "density": 1.06,
+      "chamberTemp": 60,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PC @BBL P1S",
+      "id": "GFC00",
+      "type": "PC",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PC",
+      "nozzleTemp": 280,
+      "nozzleTempInitial": 270,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        260,
+        290
+      ],
+      "fanMax": 40,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 18,
+      "flowRatio": 0.94,
+      "density": 1.185,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PC FR @BBL P1S",
+      "id": "GFC01",
+      "type": "PC",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PC FR",
+      "nozzleTemp": 280,
+      "nozzleTempInitial": 270,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        260,
+        290
+      ],
+      "fanMax": 40,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 18,
+      "flowRatio": 0.94,
+      "density": 1.19,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PET-CF @BBL X1C",
+      "id": "GFT01",
+      "type": "PET-CF",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PET-CF",
+      "nozzleTemp": 270,
+      "nozzleTempInitial": 270,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 80,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        260,
+        290
+      ],
+      "fanMax": 80,
+      "fanMin": 1,
+      "maxVolumetricSpeed": 5,
+      "flowRatio": 0.9555,
+      "density": 1.29,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PETG Basic @BBL X1C",
+      "id": "GFG00",
+      "type": "PETG",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PETG Basic",
+      "nozzleTemp": 255,
+      "nozzleTempInitial": 245,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 70,
+        "hot": 70,
+        "textured": 70
+      },
+      "nozzleTempRange": [
+        230,
+        270
+      ],
+      "fanMax": 40,
+      "fanMin": 20,
+      "maxVolumetricSpeed": 15,
+      "flowRatio": 0.95,
+      "density": 1.25,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PETG HF @BBL P1S 0.4 nozzle",
+      "id": "GFG02",
+      "type": "PETG",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PETG HF",
+      "nozzleTemp": 245,
+      "nozzleTempInitial": 230,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 70,
+        "hot": 70,
+        "textured": 70
+      },
+      "nozzleTempRange": [
+        230,
+        270
+      ],
+      "fanMax": 40,
+      "fanMin": 20,
+      "maxVolumetricSpeed": 21,
+      "flowRatio": 0.95,
+      "density": 1.28,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PETG Matte @BBL P1P 0.4 nozzle",
+      "id": "GFG03",
+      "type": "PETG",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PETG Matte",
+      "nozzleTemp": 250,
+      "nozzleTempInitial": 245,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 70,
+        "hot": 70,
+        "textured": 70
+      },
+      "nozzleTempRange": [
+        230,
+        270
+      ],
+      "fanMax": 40,
+      "fanMin": 20,
+      "maxVolumetricSpeed": 15,
+      "flowRatio": 0.95,
+      "density": 1.37,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PETG Translucent @BBL X1C",
+      "id": "GFG01",
+      "type": "PETG",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PETG Translucent",
+      "nozzleTemp": 245,
+      "nozzleTempInitial": 250,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 70,
+        "hot": 70,
+        "textured": 70
+      },
+      "nozzleTempRange": [
+        230,
+        270
+      ],
+      "fanMax": 30,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 6,
+      "flowRatio": 0.95,
+      "density": 1.25,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PETG-CF @BBL X1C 0.4 nozzle",
+      "id": "GFG50",
+      "type": "PETG-CF",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PETG-CF",
+      "nozzleTemp": 255,
+      "nozzleTempInitial": 255,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 70,
+        "hot": 70,
+        "textured": 70
+      },
+      "nozzleTempRange": [
+        240,
+        270
+      ],
+      "fanMax": 40,
+      "fanMin": 5,
+      "maxVolumetricSpeed": 11.5,
+      "flowRatio": 0.95,
+      "density": 1.25,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Aero @BBL X1C",
+      "id": "GFA11",
+      "type": "PLA-AERO",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Aero",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        210,
+        260
+      ],
+      "fanMax": 100,
+      "fanMin": 30,
+      "maxVolumetricSpeed": 6,
+      "flowRatio": 0.6,
+      "density": 1.21,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Basic @BBL P1S 0.4 nozzle",
+      "id": "GFA00",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Basic",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 21,
+      "flowRatio": 0.98,
+      "density": 1.26,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Dynamic @BBL X1C",
+      "id": "GFA13",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Dynamic",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 21,
+      "flowRatio": 0.98,
+      "density": 1.26,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Galaxy @BBL X1C",
+      "id": "GFA15",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Galaxy",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 21,
+      "flowRatio": 0.98,
+      "density": 1.19,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Glow @BBL X1C",
+      "id": "GFA12",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Glow",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 18,
+      "flowRatio": 0.98,
+      "density": 1.26,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Lite @BBL X1C",
+      "id": "GFA18",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Lite",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 16,
+      "flowRatio": 0.98,
+      "density": 1.4,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Marble @BBL X1C",
+      "id": "GFA07",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Marble",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 0.98,
+      "density": 1.22,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Matte @BBL P1S 0.4 nozzle",
+      "id": "GFA01",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Matte",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 22,
+      "flowRatio": 0.98,
+      "density": 1.32,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Metal @BBL X1C",
+      "id": "GFA02",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Metal",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 21,
+      "flowRatio": 0.98,
+      "density": 1.25,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Pure @BBL X1C",
+      "id": "GFA19",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Pure",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        220
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 0.98,
+      "density": 1.24,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Silk @BBL X1C",
+      "id": "GFA05",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Silk",
+      "nozzleTemp": 230,
+      "nozzleTempInitial": 230,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 0.98,
+      "density": 1.32,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Silk+ @BBL P1S 0.4 nozzle",
+      "id": "GFA06",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Silk+",
+      "nozzleTemp": 230,
+      "nozzleTempInitial": 230,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 0.98,
+      "density": 1.27,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Sparkle @BBL X1C",
+      "id": "GFA08",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Sparkle",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 0.98,
+      "density": 1.26,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Tough @BBL X1C",
+      "id": "GFA09",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Tough",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 21,
+      "flowRatio": 0.98,
+      "density": 1.26,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Tough+ @BBL X1C",
+      "id": "GFA10",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Tough+",
+      "nozzleTemp": 245,
+      "nozzleTempInitial": 245,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        220,
+        250
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 18,
+      "flowRatio": 0.98,
+      "density": 1.21,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Translucent @BBL X1C",
+      "id": "GFA17",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Translucent",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        200,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 0.98,
+      "density": 1.22,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA Wood @BBL X1C",
+      "id": "GFA16",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA Wood",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 18,
+      "flowRatio": 0.98,
+      "density": 1.21,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PLA-CF @BBL X1C",
+      "id": "GFA50",
+      "type": "PLA-CF",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PLA-CF",
+      "nozzleTemp": 230,
+      "nozzleTempInitial": 230,
+      "bedTemp": {
+        "cool": 45,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        210,
+        250
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 15,
+      "flowRatio": 0.98,
+      "density": 1.22,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PPA-CF @BBL X1C",
+      "id": "GFN06",
+      "type": "PPA-CF",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PPA-CF",
+      "nozzleTemp": 290,
+      "nozzleTempInitial": 290,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        280,
+        320
+      ],
+      "fanMax": 30,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 8,
+      "flowRatio": 0.96,
+      "density": 1.17,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu PVA @BBL X1C",
+      "id": "GFS04",
+      "type": "PVA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu PVA",
+      "nozzleTemp": 240,
+      "nozzleTempInitial": 240,
+      "bedTemp": {
+        "cool": 45,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        210,
+        250
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 6,
+      "flowRatio": 1,
+      "density": 1.27,
+      "isSupport": true,
+      "isSoluble": true,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu Support for ABS @BBL X1C",
+      "id": "GFS06",
+      "type": "ABS",
+      "vendor": "Bambu Lab",
+      "label": "Bambu Support for ABS",
+      "nozzleTemp": 270,
+      "nozzleTempInitial": 260,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 90,
+        "hot": 90,
+        "textured": 90
+      },
+      "nozzleTempRange": [
+        240,
+        270
+      ],
+      "fanMax": 30,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 6,
+      "flowRatio": 0.95,
+      "density": 1.16,
+      "isSupport": true,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1P 0.6 nozzle",
+        "Bambu Lab P1P 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu Support For PLA @BBL X1C",
+      "id": "GFS02",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu Support For PLA",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 40,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 1,
+      "density": 1.3,
+      "isSupport": true,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu Support G @BBL X1C",
+      "id": "GFS01",
+      "type": "PA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu Support G",
+      "nozzleTemp": 280,
+      "nozzleTempInitial": 280,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        260,
+        300
+      ],
+      "fanMax": 60,
+      "fanMin": 0,
+      "maxVolumetricSpeed": 8,
+      "flowRatio": 1,
+      "density": 1.22,
+      "isSupport": true,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu Support W @BBL X1C",
+      "id": "GFS00",
+      "type": "PLA",
+      "vendor": "Bambu Lab",
+      "label": "Bambu Support W",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 40,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 1,
+      "density": 1.3,
+      "isSupport": true,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu TPU 90A @BBL X1C",
+      "id": "GFU03",
+      "type": "TPU",
+      "vendor": "Bambu Lab",
+      "label": "Bambu TPU 90A",
+      "nozzleTemp": 225,
+      "nozzleTempInitial": 225,
+      "bedTemp": {
+        "cool": 30,
+        "eng": 30,
+        "hot": 35,
+        "textured": 35
+      },
+      "nozzleTempRange": [
+        200,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 2.8,
+      "flowRatio": 1.029,
+      "density": 1.24,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu TPU 95A @BBL X1C",
+      "id": "GFU01",
+      "type": "TPU",
+      "vendor": "Bambu Lab",
+      "label": "Bambu TPU 95A",
+      "nozzleTemp": 230,
+      "nozzleTempInitial": 230,
+      "bedTemp": {
+        "cool": 30,
+        "eng": 30,
+        "hot": 35,
+        "textured": 35
+      },
+      "nozzleTempRange": [
+        200,
+        250
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 3.6,
+      "flowRatio": 1,
+      "density": 1.22,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu TPU 95A HF @BBL P1S",
+      "id": "GFU00",
+      "type": "TPU",
+      "vendor": "Bambu Lab",
+      "label": "Bambu TPU 95A HF",
+      "nozzleTemp": 230,
+      "nozzleTempInitial": 230,
+      "bedTemp": {
+        "cool": 30,
+        "eng": 30,
+        "hot": 35,
+        "textured": 35
+      },
+      "nozzleTempRange": [
+        200,
+        250
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 1,
+      "density": 1.22,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Bambu TPU for AMS @BBL X1C",
+      "id": "GFU02",
+      "type": "TPU-AMS",
+      "vendor": "Bambu Lab",
+      "label": "Bambu TPU for AMS",
+      "nozzleTemp": 230,
+      "nozzleTempInitial": 230,
+      "bedTemp": {
+        "cool": 30,
+        "eng": 30,
+        "hot": 35,
+        "textured": 35
+      },
+      "nozzleTempRange": [
+        220,
+        240
+      ],
+      "fanMax": 40,
+      "fanMin": 20,
+      "maxVolumetricSpeed": 18,
+      "flowRatio": 0.97,
+      "density": 1.26,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.8 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "eSUN PLA+ @BBL X1C",
+      "id": "GFL03",
+      "type": "PLA",
+      "vendor": "eSUN",
+      "label": "eSUN PLA+",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 16,
+      "flowRatio": 0.98,
+      "density": 1.25,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic ABS",
+      "id": "GFB99",
+      "type": "ABS",
+      "vendor": "Generic",
+      "label": "Generic ABS",
+      "nozzleTemp": 270,
+      "nozzleTempInitial": 260,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 90,
+        "hot": 90,
+        "textured": 90
+      },
+      "nozzleTempRange": [
+        240,
+        280
+      ],
+      "fanMax": 80,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 15,
+      "flowRatio": 0.95,
+      "density": 1.04,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic ASA",
+      "id": "GFB98",
+      "type": "ASA",
+      "vendor": "Generic",
+      "label": "Generic ASA",
+      "nozzleTemp": 260,
+      "nozzleTempInitial": 260,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        240,
+        280
+      ],
+      "fanMax": 80,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 0.95,
+      "density": 1.04,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic BVOH @BBL X1C",
+      "id": "GFS97",
+      "type": "BVOH",
+      "vendor": "Generic",
+      "label": "Generic BVOH",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 40,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 8,
+      "flowRatio": 1,
+      "density": 1.13,
+      "isSupport": true,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1P 0.6 nozzle",
+        "Bambu Lab P1P 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic EVA @BBL X1C",
+      "id": "GFR99",
+      "type": "EVA",
+      "vendor": "Generic",
+      "label": "Generic EVA",
+      "nozzleTemp": 210,
+      "nozzleTempInitial": 210,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        175,
+        220
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 1,
+      "density": 0.94,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1P 0.6 nozzle",
+        "Bambu Lab P1P 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic HIPS @BBL X1C",
+      "id": "GFS98",
+      "type": "HIPS",
+      "vendor": "Generic",
+      "label": "Generic HIPS",
+      "nozzleTemp": 240,
+      "nozzleTempInitial": 240,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 90,
+        "hot": 90,
+        "textured": 90
+      },
+      "nozzleTempRange": [
+        220,
+        270
+      ],
+      "fanMax": 60,
+      "fanMin": 0,
+      "maxVolumetricSpeed": 8,
+      "flowRatio": 1,
+      "density": 1.06,
+      "isSupport": true,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1P 0.6 nozzle",
+        "Bambu Lab P1P 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PA",
+      "id": "GFN99",
+      "type": "PA",
+      "vendor": "Generic",
+      "label": "Generic PA",
+      "nozzleTemp": 260,
+      "nozzleTempInitial": 260,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        240,
+        280
+      ],
+      "fanMax": 85,
+      "fanMin": 40,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 1,
+      "density": 1.04,
+      "chamberTemp": 60,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PA-CF",
+      "id": "GFN98",
+      "type": "PA-CF",
+      "vendor": "Generic",
+      "label": "Generic PA-CF",
+      "nozzleTemp": 290,
+      "nozzleTempInitial": 290,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        260,
+        300
+      ],
+      "fanMax": 30,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 8,
+      "flowRatio": 1,
+      "density": 1.04,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PC @BBL P1S",
+      "id": "GFC99",
+      "type": "PC",
+      "vendor": "Generic",
+      "label": "Generic PC",
+      "nozzleTemp": 280,
+      "nozzleTempInitial": 270,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        260,
+        290
+      ],
+      "fanMax": 60,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 16,
+      "flowRatio": 0.94,
+      "density": 1.04,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PCTG @BBL X1C",
+      "id": "GFG97",
+      "type": "PCTG",
+      "vendor": "Generic",
+      "label": "Generic PCTG",
+      "nozzleTemp": 255,
+      "nozzleTempInitial": 255,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 70,
+        "hot": 70,
+        "textured": 70
+      },
+      "nozzleTempRange": [
+        240,
+        270
+      ],
+      "fanMax": 40,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 6,
+      "flowRatio": 0.95,
+      "density": 1.29,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1P 0.6 nozzle",
+        "Bambu Lab P1P 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PE @BBL X1C",
+      "id": "GFP99",
+      "type": "PE",
+      "vendor": "Generic",
+      "label": "Generic PE",
+      "nozzleTemp": 210,
+      "nozzleTempInitial": 210,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        175,
+        220
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 8,
+      "flowRatio": 1,
+      "density": 0.95,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1P 0.6 nozzle",
+        "Bambu Lab P1P 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PE-CF @BBL X1C",
+      "id": "GFP98",
+      "type": "PE-CF",
+      "vendor": "Generic",
+      "label": "Generic PE-CF",
+      "nozzleTemp": 210,
+      "nozzleTempInitial": 210,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        175,
+        220
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 6,
+      "flowRatio": 1,
+      "density": 0.95,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1P 0.6 nozzle",
+        "Bambu Lab P1P 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PETG",
+      "id": "GFG99",
+      "type": "PETG",
+      "vendor": "Generic",
+      "label": "Generic PETG",
+      "nozzleTemp": 255,
+      "nozzleTempInitial": 255,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 70,
+        "hot": 70,
+        "textured": 70
+      },
+      "nozzleTempRange": [
+        220,
+        270
+      ],
+      "fanMax": 90,
+      "fanMin": 40,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 0.95,
+      "density": 1.27,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PETG HF @BBL P1S 0.4 nozzle",
+      "id": "GFG96",
+      "type": "PETG",
+      "vendor": "Generic",
+      "label": "Generic PETG HF",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 70,
+        "hot": 70,
+        "textured": 70
+      },
+      "nozzleTempRange": [
+        220,
+        270
+      ],
+      "fanMax": 40,
+      "fanMin": 20,
+      "maxVolumetricSpeed": 16,
+      "flowRatio": 0.95,
+      "density": 1.28,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1S 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PETG-CF @BBL X1C",
+      "id": "GFG98",
+      "type": "PETG-CF",
+      "vendor": "Generic",
+      "label": "Generic PETG-CF",
+      "nozzleTemp": 255,
+      "nozzleTempInitial": 255,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 70,
+        "hot": 70,
+        "textured": 70
+      },
+      "nozzleTempRange": [
+        240,
+        270
+      ],
+      "fanMax": 40,
+      "fanMin": 5,
+      "maxVolumetricSpeed": 11.5,
+      "flowRatio": 0.95,
+      "density": 1.25,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PHA @BBL X1C",
+      "id": "GFR98",
+      "type": "PHA",
+      "vendor": "Generic",
+      "label": "Generic PHA",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 6,
+      "flowRatio": 1,
+      "density": 1.24,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1P 0.6 nozzle",
+        "Bambu Lab P1P 0.8 nozzle",
+        "Bambu Lab P1P 0.4 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PLA",
+      "id": "GFL99",
+      "type": "PLA",
+      "vendor": "Generic",
+      "label": "Generic PLA",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 0.98,
+      "density": 1.24,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PLA High Speed @BBL X1C",
+      "id": "GFL95",
+      "type": "PLA",
+      "vendor": "Generic",
+      "label": "Generic PLA High Speed",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 18,
+      "flowRatio": 0.98,
+      "density": 1.24,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PLA Silk",
+      "id": "GFL96",
+      "type": "PLA",
+      "vendor": "Generic",
+      "label": "Generic PLA Silk",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 7.5,
+      "flowRatio": 0.98,
+      "density": 1.24,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PLA-CF",
+      "id": "GFL98",
+      "type": "PLA-CF",
+      "vendor": "Generic",
+      "label": "Generic PLA-CF",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 45,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 0.95,
+      "density": 1.24,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PP @BBL X1C",
+      "id": "GFP97",
+      "type": "PP",
+      "vendor": "Generic",
+      "label": "Generic PP",
+      "nozzleTemp": 235,
+      "nozzleTempInitial": 235,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        220,
+        250
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 12,
+      "flowRatio": 1,
+      "density": 0.93,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1P 0.6 nozzle",
+        "Bambu Lab P1P 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PP-CF @BBL X1C",
+      "id": "GFP96",
+      "type": "PP-CF",
+      "vendor": "Generic",
+      "label": "Generic PP-CF",
+      "nozzleTemp": 235,
+      "nozzleTempInitial": 235,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        220,
+        250
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 6,
+      "flowRatio": 1,
+      "density": 1.01,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1P 0.6 nozzle",
+        "Bambu Lab P1P 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PP-GF @BBL X1C",
+      "id": "GFP95",
+      "type": "PP-GF",
+      "vendor": "Generic",
+      "label": "Generic PP-GF",
+      "nozzleTemp": 235,
+      "nozzleTempInitial": 235,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        220,
+        250
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 6,
+      "flowRatio": 1,
+      "density": 1.05,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1P 0.6 nozzle",
+        "Bambu Lab P1P 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PPA-CF @BBL X1C",
+      "id": "GFN97",
+      "type": "PPA-CF",
+      "vendor": "Generic",
+      "label": "Generic PPA-CF",
+      "nozzleTemp": 290,
+      "nozzleTempInitial": 290,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        280,
+        320
+      ],
+      "fanMax": 35,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 6.5,
+      "flowRatio": 0.96,
+      "density": 1.17,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1P 0.6 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1P 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PPA-GF @BBL X1C",
+      "id": "GFN96",
+      "type": "PPA-GF",
+      "vendor": "Generic",
+      "label": "Generic PPA-GF",
+      "nozzleTemp": 290,
+      "nozzleTempInitial": 290,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        280,
+        320
+      ],
+      "fanMax": 30,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 6,
+      "flowRatio": 0.96,
+      "density": 1.17,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab P1P 0.6 nozzle",
+        "Bambu Lab P1P 0.8 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic PVA",
+      "id": "GFS99",
+      "type": "PVA",
+      "vendor": "Generic",
+      "label": "Generic PVA",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 45,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 16,
+      "flowRatio": 0.95,
+      "density": 1.24,
+      "isSupport": true,
+      "isSoluble": true,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic TPU",
+      "id": "GFU99",
+      "type": "TPU",
+      "vendor": "Generic",
+      "label": "Generic TPU",
+      "nozzleTemp": 240,
+      "nozzleTempInitial": 240,
+      "bedTemp": {
+        "cool": 30,
+        "eng": 30,
+        "hot": 35,
+        "textured": 35
+      },
+      "nozzleTempRange": [
+        200,
+        250
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 3.2,
+      "flowRatio": 1,
+      "density": 1.24,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Generic TPU for AMS @BBL X1C",
+      "id": "GFU98",
+      "type": "TPU-AMS",
+      "vendor": "Generic",
+      "label": "Generic TPU for AMS",
+      "nozzleTemp": 230,
+      "nozzleTempInitial": 230,
+      "bedTemp": {
+        "cool": 30,
+        "eng": 30,
+        "hot": 35,
+        "textured": 35
+      },
+      "nozzleTempRange": [
+        200,
+        250
+      ],
+      "fanMax": 50,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 10.5,
+      "flowRatio": 1,
+      "density": 1.26,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Overture Matte PLA @BBL X1C",
+      "id": "GFL05",
+      "type": "PLA",
+      "vendor": "Overture",
+      "label": "Overture Matte PLA",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 16,
+      "flowRatio": 0.98,
+      "density": 1.22,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "Overture PLA @BBL X1C",
+      "id": "GFL04",
+      "type": "PLA",
+      "vendor": "Overture",
+      "label": "Overture PLA",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 15,
+      "flowRatio": 0.98,
+      "density": 1.2,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "PolyLite ABS @BBL X1C",
+      "id": "GFB60",
+      "type": "ABS",
+      "vendor": "Polymaker",
+      "label": "PolyLite ABS",
+      "nozzleTemp": 270,
+      "nozzleTempInitial": 260,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 90,
+        "hot": 90,
+        "textured": 90
+      },
+      "nozzleTempRange": [
+        240,
+        280
+      ],
+      "fanMax": 80,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 15,
+      "flowRatio": 0.95,
+      "density": 1.03,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "PolyLite ASA @BBL X1C",
+      "id": "GFB61",
+      "type": "ASA",
+      "vendor": "Polymaker",
+      "label": "PolyLite ASA",
+      "nozzleTemp": 260,
+      "nozzleTempInitial": 260,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 100,
+        "hot": 100,
+        "textured": 100
+      },
+      "nozzleTempRange": [
+        240,
+        280
+      ],
+      "fanMax": 80,
+      "fanMin": 10,
+      "maxVolumetricSpeed": 13,
+      "flowRatio": 0.95,
+      "density": 1.02,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "PolyLite PETG @BBL X1C",
+      "id": "GFG60",
+      "type": "PETG",
+      "vendor": "Polymaker",
+      "label": "PolyLite PETG",
+      "nozzleTemp": 255,
+      "nozzleTempInitial": 255,
+      "bedTemp": {
+        "cool": 0,
+        "eng": 70,
+        "hot": 70,
+        "textured": 70
+      },
+      "nozzleTempRange": [
+        220,
+        270
+      ],
+      "fanMax": 90,
+      "fanMin": 40,
+      "maxVolumetricSpeed": 11.5,
+      "flowRatio": 0.95,
+      "density": 1.27,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 0.8 nozzle",
+        "Bambu Lab X1 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "PolyLite PLA @BBL X1C",
+      "id": "GFL00",
+      "type": "PLA",
+      "vendor": "Polymaker",
+      "label": "PolyLite PLA",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 15,
+      "flowRatio": 0.95,
+      "density": 1.24,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    },
+    {
+      "name": "PolyTerra PLA @BBL X1C",
+      "id": "GFL01",
+      "type": "PLA",
+      "vendor": "Polymaker",
+      "label": "PolyTerra PLA",
+      "nozzleTemp": 220,
+      "nozzleTempInitial": 220,
+      "bedTemp": {
+        "cool": 35,
+        "eng": 0,
+        "hot": 55,
+        "textured": 55
+      },
+      "nozzleTempRange": [
+        190,
+        240
+      ],
+      "fanMax": 100,
+      "fanMin": 100,
+      "maxVolumetricSpeed": 22,
+      "flowRatio": 0.98,
+      "density": 1.31,
+      "isSupport": false,
+      "isSoluble": false,
+      "compatiblePrinters": [
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.6 nozzle",
+        "Bambu Lab X1 Carbon 0.8 nozzle",
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1S 0.6 nozzle",
+        "Bambu Lab P1S 0.8 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab X1E 0.6 nozzle",
+        "Bambu Lab X1E 0.8 nozzle"
+      ]
+    }
+  ],
+  "skus": {
+    "GFB00": "Bambu ABS",
+    "GFB50": "Bambu ABS-GF",
+    "GFB01": "Bambu ASA",
+    "GFB02": "Bambu ASA-Aero",
+    "GFB51": "Bambu ASA-CF",
+    "GFN03": "Bambu PA-CF",
+    "GFN05": "Bambu PA6-CF",
+    "GFN08": "Bambu PA6-GF",
+    "GFN04": "Bambu PAHT-CF",
+    "GFC00": "Bambu PC",
+    "GFC01": "Bambu PC FR",
+    "GFT01": "Bambu PET-CF",
+    "GFG00": "Bambu PETG Basic",
+    "GFG02": "Bambu PETG HF",
+    "GFG03": "Bambu PETG Matte",
+    "GFG01": "Bambu PETG Translucent",
+    "GFG50": "Bambu PETG-CF",
+    "GFA11": "Bambu PLA Aero",
+    "GFA00": "Bambu PLA Basic",
+    "GFA13": "Bambu PLA Dynamic",
+    "GFA15": "Bambu PLA Galaxy",
+    "GFA12": "Bambu PLA Glow",
+    "GFA18": "Bambu PLA Lite",
+    "GFA07": "Bambu PLA Marble",
+    "GFA01": "Bambu PLA Matte",
+    "GFA02": "Bambu PLA Metal",
+    "GFA19": "Bambu PLA Pure",
+    "GFA05": "Bambu PLA Silk",
+    "GFA06": "Bambu PLA Silk+",
+    "GFA08": "Bambu PLA Sparkle",
+    "GFA09": "Bambu PLA Tough",
+    "GFA10": "Bambu PLA Tough+",
+    "GFA17": "Bambu PLA Translucent",
+    "GFA16": "Bambu PLA Wood",
+    "GFA50": "Bambu PLA-CF",
+    "GFN06": "Bambu PPA-CF",
+    "GFT02": "Bambu PPS-CF",
+    "GFS04": "Bambu PVA",
+    "GFS06": "Bambu Support for ABS",
+    "GFS02": "Bambu Support For PLA",
+    "GFS01": "Bambu Support G",
+    "GFS00": "Bambu Support W",
+    "GFU04": "Bambu TPU 85A",
+    "GFU03": "Bambu TPU 90A",
+    "GFU01": "Bambu TPU 95A",
+    "GFU00": "Bambu TPU 95A HF",
+    "GFU02": "Bambu TPU for AMS",
+    "GFL03": "eSUN PLA+",
+    "GFB99": "Generic ABS",
+    "GFB98": "Generic ASA",
+    "GFS97": "Generic BVOH",
+    "GFR99": "Generic EVA",
+    "GFS98": "Generic HIPS",
+    "GFN99": "Generic PA",
+    "GFN98": "Generic PA-CF",
+    "GFC99": "Generic PC",
+    "GFG97": "Generic PCTG",
+    "GFP99": "Generic PE",
+    "GFP98": "Generic PE-CF",
+    "GFG99": "Generic PETG",
+    "GFG96": "Generic PETG HF",
+    "GFG98": "Generic PETG-CF",
+    "GFR98": "Generic PHA",
+    "GFL99": "Generic PLA",
+    "GFL95": "Generic PLA High Speed",
+    "GFL96": "Generic PLA Silk",
+    "GFL98": "Generic PLA-CF",
+    "GFP97": "Generic PP",
+    "GFP96": "Generic PP-CF",
+    "GFP95": "Generic PP-GF",
+    "GFN97": "Generic PPA-CF",
+    "GFN96": "Generic PPA-GF",
+    "GFT97": "Generic PPS",
+    "GFT98": "Generic PPS-CF",
+    "GFS99": "Generic PVA",
+    "GFU99": "Generic TPU",
+    "GFU98": "Generic TPU for AMS",
+    "GFL05": "Overture Matte PLA",
+    "GFL04": "Overture PLA",
+    "GFB60": "PolyLite ABS",
+    "GFB61": "PolyLite ASA",
+    "GFG60": "PolyLite PETG",
+    "GFL00": "PolyLite PLA",
+    "GFL01": "PolyTerra PLA"
+  },
+  "processConfigs": {
+    "0.28mm Extra Draft @BBL X1C": {
+      "bottom_shell_layers": "3",
+      "enable_prime_tower": "1",
+      "enable_support": "0",
+      "ironing_type": "no ironing",
+      "layer_height": "0.28",
+      "seam_position": "aligned",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "support_type": "tree(auto)",
+      "top_shell_layers": "4",
+      "wall_loops": "2"
+    },
+    "0.20mm Standard @BBL X1C": {
+      "bottom_shell_layers": "3",
+      "enable_prime_tower": "1",
+      "enable_support": "0",
+      "ironing_type": "no ironing",
+      "layer_height": "0.2",
+      "seam_position": "aligned",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "support_type": "tree(auto)",
+      "top_shell_layers": "5",
+      "wall_loops": "2"
+    },
+    "0.12mm High Quality @BBL X1C": {
+      "bottom_shell_layers": "5",
+      "enable_prime_tower": "1",
+      "enable_support": "0",
+      "ironing_type": "no ironing",
+      "layer_height": "0.12",
+      "seam_position": "aligned",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "gyroid",
+      "support_type": "tree(auto)",
+      "top_shell_layers": "5",
+      "wall_loops": "2"
+    },
+    "0.20mm Strength @BBL X1C": {
+      "bottom_shell_layers": "3",
+      "enable_prime_tower": "1",
+      "enable_support": "0",
+      "ironing_type": "no ironing",
+      "layer_height": "0.2",
+      "seam_position": "aligned",
+      "sparse_infill_density": "25%",
+      "sparse_infill_pattern": "grid",
+      "support_type": "tree(auto)",
+      "top_shell_layers": "5",
+      "wall_loops": "6"
+    },
+    "0.08mm High Quality @BBL X1C": {
+      "bottom_shell_layers": "7",
+      "enable_prime_tower": "1",
+      "enable_support": "0",
+      "ironing_type": "no ironing",
+      "layer_height": "0.08",
+      "seam_position": "aligned",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "gyroid",
+      "support_type": "tree(auto)",
+      "top_shell_layers": "9",
+      "wall_loops": "2"
+    }
+  },
+  "source": "Bambu Studio bundled BBL profiles, P1S 0.4 mm snapshot; generated 2026-09-28"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "bambu-web",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "build": "pnpm --filter @bambu-web/core build && pnpm --filter @bambu-web/server build",
+    "typecheck": "pnpm --filter @bambu-web/core typecheck && pnpm --filter @bambu-web/server typecheck",
+    "dev:server": "pnpm --filter @bambu-web/server dev",
+    "start": "pnpm --filter @bambu-web/server start"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
