@@ -1,0 +1,16 @@
+services:
+  bambu-web:
+    image: dahetao/bambu-web:latest
+    container_name: bambu-web
+    restart: unless-stopped
+    # Use host networking on Linux for LAN auto-discovery
+    network_mode: host
+    environment:
+      PORT: "8686"
+      BAMBU_WEB_DATA_DIR: /data
+      # Optional: set an admin password for web login and MCP Bearer auth
+      # BAMBU_ADMIN_PASSWORD: "change-this-password"
+      # Optional: external base URL for MCP upload/download links
+      # BAMBU_PUBLIC_URL: "https://bambu.example.com"
+    volumes:
+      - ./data:/data
